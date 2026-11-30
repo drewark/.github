@@ -1,1 +1,4 @@
 * text=auto eol=lf
+
+# User-facing content
+SECURITY.md -linguist-documentation
